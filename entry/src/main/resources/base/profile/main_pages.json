@@ -1,0 +1,18 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Login",
+    "pages/Register",
+    "pages/ForgotPassword",
+    "pages/Profile",
+    "pages/Main",
+    "pages/MyPets",
+    "pages/AddPet",
+    "pages/HealthRecords",
+    "pages/Cart",
+    "pages/MyOrders",
+    "pages/Favorites",
+    "pages/Settings",
+    "pages/About"
+  ]
+}

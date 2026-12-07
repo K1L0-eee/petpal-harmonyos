@@ -1,0 +1,67 @@
+export class AppColors {
+  static PRIMARY_COLOR = '#10B981';
+  static PRIMARY_LIGHT = '#D1FAE5';
+  static PRIMARY_DARK = '#059669';
+  static SECONDARY_COLOR = '#6366F1';
+  static ACCENT_COLOR = '#F59E0B';
+  static SUCCESS_COLOR = '#10B981';
+  static WARNING_COLOR = '#F59E0B';
+  static ERROR_COLOR = '#EF4444';
+  static TEXT_PRIMARY = '#1E293B';
+  static TEXT_SECONDARY = '#64748B';
+  static TEXT_TERTIARY = '#94A3B8';
+  static BG_PRIMARY = '#F8FAFC';
+  static BG_SECONDARY = '#F1F5F9';
+  static BG_TERTIARY = '#E2E8F0';
+  static DIVIDER_COLOR = '#E2E8F0';
+  static CARD_BG = '#FFFFFF';
+  static SURFACE_COLOR = '#FFFFFF';
+  static WHITE = '#FFFFFF';
+  static BLACK = '#000000';
+  static TRANSPARENT = '#00000000';
+  static SHADOW = '#1E293B10';
+}
+
+export class DarkColors {
+  static PRIMARY_COLOR = '#34D399';
+  static PRIMARY_LIGHT = '#1E293B';
+  static PRIMARY_DARK = '#10B981';
+  static SECONDARY_COLOR = '#818CF8';
+  static ACCENT_COLOR = '#FBBF24';
+  static SUCCESS_COLOR = '#34D399';
+  static WARNING_COLOR = '#FBBF24';
+  static ERROR_COLOR = '#F87171';
+  static TEXT_PRIMARY = '#F1F5F9';
+  static TEXT_SECONDARY = '#94A3B8';
+  static TEXT_TERTIARY = '#64748B';
+  static BG_PRIMARY = '#0F172A';
+  static BG_SECONDARY = '#1E293B';
+  static BG_TERTIARY = '#334155';
+  static DIVIDER_COLOR = '#334155';
+  static CARD_BG = '#1E293B';
+  static SURFACE_COLOR = '#1E293B';
+}
+
+export class Icons {
+  static HOME = 'assets/icons/home.svg';
+  static CHAT = 'assets/icons/chat.svg';
+  static EXPLORE = 'assets/icons/explore.svg';
+  static SHOP = 'assets/icons/shop.svg';
+  static PROFILE = 'assets/icons/profile.svg';
+  static PET = 'assets/icons/pet.svg';
+  static HEALTH = 'assets/icons/health.svg';
+  static CART = 'assets/icons/cart.svg';
+  static ORDER = 'assets/icons/order.svg';
+  static HEART = 'assets/icons/heart.svg';
+  static SETTINGS = 'assets/icons/settings.svg';
+  static INFO = 'assets/icons/info.svg';
+  static BACK = 'assets/icons/back.svg';
+  static ADD = 'assets/icons/add.svg';
+  static EDIT = 'assets/icons/edit.svg';
+  static DELETE = 'assets/icons/delete.svg';
+  static CHECK = 'assets/icons/check.svg';
+  static PLUS = 'assets/icons/plus.svg';
+  static MINUS = 'assets/icons/minus.svg';
+  static SEARCH = 'assets/icons/search.svg';
+  static NOTIFICATION = 'assets/icons/notification.svg';
+}

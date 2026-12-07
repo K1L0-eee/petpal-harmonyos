@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+set -e
+
+echo "[pre-commit] Running PetPal automated tests & secret leak check..."
+node --test tests/validation.test.mjs tests/deepseek_client.test.mjs tests/security_scan.test.mjs
